@@ -7,16 +7,28 @@ This page gives the standard for <i>MMSR</i> addresses specification that is typ
 ## Presentation
 
 <p align="justify">
-To identify a pose without ambiguities a <i>MAC</i> address, a master timestamps, a segment timestamps and the timestamps of the pose has to be given. <i>MMSR</i> addresses are the formalism used to specify those information. 
+To identify poses without ambiguities a <i>MAC</i> address, a master timestamps, a segment timestamps and the timestamps range of the poses have to be given. <i>MMSR</i> addresses are the formalism used to specify those information. 
 </p>
 
 <p align="justify">
-First of all, timestamps are build using an unix timestamps for the second part and a secondary token representing the microseconds of the event it describes separate with an underscore. As an example, the following line give each an valid timestamp : 
+First of all, timestamps are build using an unix timestamps for the second part and a secondary token representing the microseconds of the event it describes separate with an underscore. As an example, the following line give each an valid timestamps : 
 </p>
 
     1400683880_023612
     1451265121_823612
 
+<p align="justify">
+An <i>MMSR</i> address simply gives the required information needed to identify poses in a specific order and using the following format : 
+</p>
 
+    aa-bb-cc-dd-ee-ff/1400683811/1400683814/1400683880_023612-1400684104_023612
 
-## Examples
+<p align="justify">
+The first element of the address gives the camera <i>MAC</i> address when the second and third elements give the master and segment timestamps, respectively. Two timestamps are then given, separated by a minus, that gives the range of the poses pointed by the <i>MMSR</i> address. In order to point a single pose, the following address has to be given : 
+</p>
+
+    aa-bb-cc-dd-ee-ff/1400683811/1400683814/1400683880_023612-1400683880_023612
+
+<p align="justify">
+that only point the pose with timestamps <i>1400683880_023612</i>. Standard refinement module always expect poses specification using this formalism of <i>MMSR</i> addresses.
+</p>
