@@ -19,3 +19,9 @@ coming out of the digitizing devices. In other word, they offer a data processin
 interface that allows to obtain most important and fundamental refined data that
 can be used by external modules to produce more refined and complex results.
 </p>
+
+## Development
+
+<p align="justify">
+The <i>srm-kernel</i> is currently in beta. The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/csps-suite/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
+</p>
