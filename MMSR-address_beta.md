@@ -30,5 +30,5 @@ The first element of the address gives the camera <i>MAC</i> address when the se
     aa-bb-cc-dd-ee-ff/1400683811/1400683814/1400683880_023612-1400683880_023612
 
 <p align="justify">
-that only point the pose with timestamps <i>1400683880_023612</i>. Standard refinement module always expect poses specification using this formalism of <i>MMSR</i> addresses.
+where the poses range only contains a single possible element. Standard refinement module always expect poses specification using this formalism of <i>MMSR</i> addresses.
 </p>
