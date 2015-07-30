@@ -22,6 +22,12 @@ The srm-modules, being part of the kernel or not, offer a standardised interface
 The following pages give the documentation of each implemented kernel srm-module explaining all their specificities : 
 </p>
 
+<p align="justify">
+Being central in the module standard interface and linked to the standardised data storage structure, the MMSR addresses specification is described on the following page : 
+</p>
+
+[MMSR address standard](MMSR address_beta)
+
 ## Development
 
 <p align="justify">
