@@ -50,3 +50,46 @@ The standard interface formalise the way arguments and parameters not engaged in
 
     The parameter of this argument gives the root path on which
     the standard data storage is mounted on the considered computer
+
+<p align="justify">
+The following arguments are related to the srm-module script execution : 
+</p>
+
+    --display
+
+    The parameter of this argument gives the execution mode of the
+    srm-module. The default value is 'default' and trigger the
+    module data processing.
+
+    If 'nodes' is provided and if the mount point of the standard
+    storage structure is specified, the modules dumps on the
+    standard error output the list of the storage node containing
+    data that can be considered by the srm-module as input data.
+
+    If 'hash' is provided, the module dumps on the standard error
+    output the value of the hash it will create for the output
+    data storage node considering the given arguments and their
+    parameters.
+
+    If 'iclass' or 'iclass' is provided as parameter, the module
+    dumps in the standard error output the input and output
+    classification of the input and output data it considers in
+    it processing chain, respectively.
+
+    --thread
+
+    The parameter of the argument can be both a number or a path
+    to a GNU parallel SSH configuration file.
+
+    If a number is provided, the module executes its task on the
+    local machine using the provided number as thread count. If
+    a configuration file is provided, the module uses it to
+    specify GNU parallel the available node and thread count for
+    its data processing.
+
+    --force
+
+    If the parameter of this argument is 'false', the module do
+    not reprocess data already processed. If 'true' is provided
+    as parameter, the module process data and also reprocess 
+    data already processed.
