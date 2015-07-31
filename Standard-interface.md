@@ -14,24 +14,24 @@ The first element of the standard interface are given by simple rules that have 
 The first rule modules are subject to is related to the way arguments and parameters are handled to produce to module hash sum used for data refinement results storage : 
 </p>
 
-    ----------------------------------------------------------------
-    Any given argument, specified with '--' or '-' switches, has
-    to come with a parameter. In other work, arguments cannot be
-    given without one and only one parameter
+    Any given argument, specified with '--' or '-' switches, has to
+    come with a parameter. In other work, arguments cannot be given
+    without one and only one parameter
 
 <p align="justify">
 The second rules is also linked to the way module hash sums are computed on the basis of the command line : 
 </p>
 
     A argument starting with '--' switch is not considered in the
-    computation of the module hash sum. In other words, only 
-    arguments starting with '-' switch are kept for this computation.
+    computation of the module hash sum. In other words, arguments 
+    starting with '-' switch are the only arguments kept for this
+    computation.
 
 <p align="justify">
 It follows from that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage for the refined data. This consideration motivates the last following rule : 
 </p>
 
-    Arguments specified with '-' switch cannot have default values
+    Arguments specified with '-' switch cannot have default values.
 
 <p align="justify">
 It means that an argument engaged in the computation of the hash sum required by the module has to be formally given at each srm-module call. The module has not the right to used a default value.
@@ -49,8 +49,8 @@ The standard interface formalise the way arguments and parameters not engaged in
 
     --mount-point
 
-    The parameter of this argument gives the root path on which
-    the standard data storage is mounted on the considered computer
+    The parameter of this argument gives the root path on which the 
+    standard data storage is mounted on the considered computer
 
 <p align="justify">
 The following arguments are related to the srm-module script execution : 
@@ -68,32 +68,32 @@ The following arguments are related to the srm-module script execution :
     data that can be considered by the srm-module as input data.
 
     If 'hash' is provided, the module dumps on the standard error
-    output the value of the hash it will create for the output
-    data storage node considering the given arguments and their
+    output the value of the hash it will create for the output data
+    storage node considering the given arguments and their
     parameters.
 
     If 'iclass' or 'iclass' is provided as parameter, the module
     dumps in the standard error output the input and output
-    classification of the input and output data it considers in
-    it processing chain, respectively.
+    classification of the input and output data it considers in it
+    processing chain, respectively.
 
     --thread
 
-    The parameter of the argument can be both a number or a path
-    to a GNU parallel SSH configuration file.
+    The parameter of the argument can be both a number or a path to
+    a GNU parallel SSH configuration file.
 
     If a number is provided, the module executes its task on the
-    local machine using the provided number as thread count. If
-    a configuration file is provided, the module uses it to
-    specify GNU parallel the available node and thread count for
-    its data processing.
+    local machine using the provided number as thread count. If a
+    configuration file is provided, the module uses it to specify
+    GNU parallel the available node and thread count for its data
+    processing.
 
     --force
 
-    If the parameter of this argument is 'false', the module do
-    not reprocess data already processed. If 'true' is provided
-    as parameter, the module process data and also reprocess 
-    data already processed.
+    If the parameter of this argument is 'false', the module do not
+    reprocess data already processed. If 'true' is provided as
+    parameter, the module process data and also reprocess data 
+    already processed.
 
 <p align="justify">
 Finally, the following arguments are used to signify to srm-modules which data have to be considered for the refinement they have to perform : 
@@ -106,20 +106,20 @@ Finally, the following arguments are used to signify to srm-modules which data h
     processing stage.
 
     This argument allows only one single MMSR as parameter. Now,
-    this argument can be respecified with a parameter as many
-    time as necessary.
+    this argument can be respecified with a parameter as many times
+    as necessary.
 
     -n
 
-    Formally, the parameter of this argument is not part of
-    the standard interface being engage in the computation
-    of the module hash. Nevertheless it is documented here
-    because it appears in each srm-module call.
+    Formally, the parameter of this argument is not part of the
+    standard interface being engage in the computation of the module 
+    hash. Nevertheless it is documented here because it appears in
+    each srm-module call.
 
-    The parameter of this argument is used to identify the
-    data storage node to consider for searching poses to
-    process using the provided MMSR addresses. A list of
-    the possible node can be displayed using 
+    The parameter of this argument is used to identify the data 
+    storage node to consider for searching poses to process using
+    the provided MMSR addresses. A list of the possible node can be
+    displayed using 
 
         --display nodes (--mount-point required)
 
