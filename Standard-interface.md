@@ -23,7 +23,13 @@ The second rules is also linked to the way module hash sums are computed on the 
 > A argument starting with '--' switch is not considered in the computation of the module hash sum. In other words, only arguments starting with '-' switch are kept for this computation.
 
 <p align="justify">
-It follows from that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage for the refined data.
+It follows from that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage for the refined data. This consideration motivates the last following rule : 
+</p>
+
+> Arguments specified with '-' switch cannot have default values
+
+<p align="justify">
+It means that an argument engaged in the computation of the hash sum required by the module has to be formally given at each srm-module call. The module has not the right to used a default value.
 </p>
 
 ## Standard interface
