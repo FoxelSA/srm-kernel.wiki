@@ -6,7 +6,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta**
 
-* [Home page](Home_beta)
-* [Module standard interface](Standard interface)
-* [srm-elphel - Elphel module](srm-elphel_beta)
-* [MMSR address standard](MMSR address_beta)
+* [Home page](Home)
+* [Module standard interface](Standard interface_v0.1)
+* [srm-elphel - Elphel module](srm-elphel_v0.1)
+* [MMSR address standard](MMSR address_v0.1)
