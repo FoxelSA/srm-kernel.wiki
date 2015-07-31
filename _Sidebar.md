@@ -5,7 +5,7 @@
 
  * [Module standard interface](Standard interface_v0.1)
 
-&nbps; Module : 
+&nbsp; Module : 
 
  * [srm-elphel - Elphel module](srm-elphel_v0.1)
 
