@@ -15,3 +15,13 @@ The usage of this module is extremely simple requiring only the standard storage
 </p>
 
 ## Demonstration
+
+<p align="justify">
+Considering raw data coming from an Elphel camera device, the module usage can be simply illustrated by the following command : 
+</p>
+
+    srm-elphel --mount-point /path/to/storage\
+               --address 00-0e-64-08-1b-6e/1400683811/1400683814/\
+               1400683880_023612-1400684950_023612\
+               --address 00-0e-64-08-1b-6e/1400683811/1400683814/\
+               1400684000_023612-1400684104_023612
