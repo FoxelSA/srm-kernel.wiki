@@ -8,4 +8,5 @@ This page gives access to development history. It gives the added features docum
 
 * [Home page](Home_beta)
 * [Module standard interface](Standard interface)
+* [srm-elphel - Elphel module](srm-elphel_beta)
 * [MMSR address standard](MMSR address_beta)
