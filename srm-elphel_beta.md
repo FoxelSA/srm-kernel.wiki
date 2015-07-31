@@ -11,7 +11,7 @@ The srm-module is the part of the specific srm-modules that consider camera devi
 ## Presentation
 
 <p align="justify">
-The usage of this module is extremely simple requiring only the standard storage structure mount point and a collection of <i>MMSR</i> addresses. It means that this module does not require any specific parameter in addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface">standard interface</a> arguments and parameters.
+The usage of this module is extremely simple requiring only the standard storage structure mount point and a collection of <i>MMSR</i> addresses. In other words this module does not require any specific parameter in addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface">standard interface</a> arguments and parameters.
 </p>
 
 ## Demonstration
