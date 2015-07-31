@@ -93,3 +93,33 @@ The following arguments are related to the srm-module script execution :
     not reprocess data already processed. If 'true' is provided
     as parameter, the module process data and also reprocess 
     data already processed.
+
+<p align="justify">
+Finally, the following arguments are used to signify to srm-modules which data have to be considered for the refinement they have to perform : 
+</p>
+
+    --address
+
+    The parameter of this argument is MMSR addresses used to
+    determine which poses have to be considered by the module
+    processing stage.
+
+    This argument allows only one single MMSR as parameter. Now,
+    this argument can be respecified with a parameter as many
+    time as necessary.
+
+    -n
+
+    Formally, the parameter of this argument is not part of
+    the standard interface being engage in the computation
+    of the module hash. Nevertheless it is documented here
+    because it appears in each srm-module call.
+
+    The parameter of this argument is used to identify the
+    data storage node to consider for searching poses to
+    process using the provided MMSR addresses. A list of
+    the possible node can be displayed using 
+
+        --display nodes (--mount-point required)
+
+    as argument and parameter of the module.
