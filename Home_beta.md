@@ -47,12 +47,6 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 * __parallel__
 
 <p align="justify">
-The <i>srm-kernel</i> comes also with the following external dependencies : 
-</p>
-
-* _
-
-<p align="justify">
 that have to be installed following their own documentation.
 </p>
 
