@@ -1,15 +1,15 @@
 <br />
 &nbsp; [Home](Home)
 
-&nbsp; Standard interface : 
+&nbsp; Section : standard interface
 
  * [Module standard interface](Standard interface_v0.1)
 
-&nbsp; Module : 
+&nbsp; Section : srm-odules 
 
  * [srm-elphel - Elphel module](srm-elphel_v0.1)
 
-&nbsp; Address : 
+&nbsp; Section : mmsr address 
 
  * [MMSR address standard](MMSR address_v0.1)
 
