@@ -7,4 +7,5 @@ This page gives access to development history. It gives the added features docum
 **Beta**
 
 * [Home page](Home_beta)
+* [Module standard interface](Standard interface)
 * [MMSR address standard](MMSR address_beta)
