@@ -36,4 +36,8 @@ It follows from that a srm-module called with the exact same arguments and param
 It means that an argument engaged in the computation of the hash sum required by the module has to be formally given at each srm-module call. The module has not the right to used a default value.
 </p>
 
+<p align="justify">
+Finally, a last good practice about implementation of the srm-module processing kernel concern re-processing of the same data using the same processing chain : srm-module have the responsibility to detects already processed data, at the level of the poses, in order not to process them more than once. Moreover, srm-modules have to check if the forced reprocessing parameter is provided to reprocess already processed data.
+</p>
+
 ## Standard interface
