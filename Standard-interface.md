@@ -11,9 +11,19 @@ The first element of the standard interface are given by simple rules that have 
 </p>
 
 <p align="justify">
-The first rule modules are subject to is the following : 
+The first rule modules are subject to is related to the way arguments and parameters are handled to produce to module hash sum used for data refinement results storage : 
 </p>
 
 > Any given argument, specified with '--' or '-' switches, has to come with a parameter. In other work, arguments cannot be given without one and only one parameter
+
+<p align="justify">
+The second rules is also linked to the way module hash sums are computed on the basis of the command line : 
+</p>
+
+> A argument starting with '--' switch is not considered in the computation of the module hash sum. In other words, only arguments starting with '-' switch are kept for this computation.
+
+<p align="justify">
+It follows from that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage for the refined data.
+</p>
 
 ## Standard interface
