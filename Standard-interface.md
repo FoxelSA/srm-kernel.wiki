@@ -41,3 +41,12 @@ Finally, a last good practice about implementation of the srm-module processing 
 </p>
 
 ## Standard interface
+
+<p align="justify">
+The standard interface formalise the way arguments and parameters not engaged in the computation of the srm-module hash sums have to be specified. Those arguments and parameters are common to all srm-modules and concern specification of the parameters that are not linked to the proper data refinement parameterisation. Starting with the data storage related arguments : 
+</p>
+
+    --mount-point
+
+    The parameter of this argument gives the root path on which
+    the standard data storage is mounted on the considered computer
