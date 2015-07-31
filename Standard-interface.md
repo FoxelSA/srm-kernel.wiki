@@ -14,6 +14,7 @@ The first element of the standard interface are given by simple rules that have 
 The first rule modules are subject to is related to the way arguments and parameters are handled to produce to module hash sum used for data refinement results storage : 
 </p>
 
+    ----------------------------------------------------------------
     Any given argument, specified with '--' or '-' switches, has
     to come with a parameter. In other work, arguments cannot be
     given without one and only one parameter
