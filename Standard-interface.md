@@ -123,3 +123,7 @@ Finally, the following arguments are used to signify to srm-modules which data h
         --display nodes (--mount-point required)
 
     as argument and parameter of the module.
+
+<p align="justify">
+More documentation about <i>MMSR</i> can be found on the following <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_beta">page</a>.
+</p>
