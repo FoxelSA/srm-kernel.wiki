@@ -18,7 +18,7 @@ This repository contains the kernel standard refinement module. The kernel modul
 The srm-modules, being part of the kernel or not, offer a standardised interface for data refinement processing. This standardisation is deeply linked to the standardisation of the data storage structure. The following page gives the presentation of the standardised module interface : 
 </p>
 
-* [Module standard interface](Standard interface_v0.1)
+* [Module standard interface](Standard interface_beta)
 
 <p align="justify">
 The following pages give the documentation of each implemented kernel srm-module explaining all their specificities : 
