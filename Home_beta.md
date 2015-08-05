@@ -30,7 +30,7 @@ The following pages give the documentation of each implemented kernel srm-module
 Being central in the module standard interface and linked to the standardised data storage structure, the MMSR addresses specification is described on the following page : 
 </p>
 
-* [MMSR address standard](MMSR address_v0.1)
+* [MMSR address standard](MMSR address_beta)
 
 ## Development
 
