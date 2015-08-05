@@ -11,7 +11,7 @@ To identify poses without ambiguities a <i>MAC</i> address, a master timestamps,
 </p>
 
 <p align="justify">
-First of all, timestamps are build using an unix timestamps for the second part and a secondary token representing the microseconds of the event it describes separate with an underscore. As an example, the following line give each an valid timestamps : 
+First of all, timestamps are build using an unix timestamps for the second part and a secondary token representing the microseconds of the event it describes separate with an underscore. As an example, the following line give each valid timestamps : 
 </p>
 
     1400683880_023612
