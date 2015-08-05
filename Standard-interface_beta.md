@@ -19,7 +19,7 @@ The first rule modules are subject to is related to the way arguments and parame
 </p>
 
     Any given argument, specified with '--' or '-' switches, has to
-    come with a parameter. In other work, arguments cannot be given
+    come with a parameter. In other words, arguments cannot be given
     without one and only one parameter
 
 <p align="justify">
