@@ -1,4 +1,4 @@
-## SRM - Standard Refinement Modules<br />Kernel modules
+## Standard Refinement Modules<br />Kernel modules - srm-kernel 0.2
 
 <p align="justify">
 The standard refinement modules (SRM) are responsible of data processing engaged in the standard data storage structure. In this way, they are also responsible of maintaining the storage structure through the management of the data processing.
@@ -18,24 +18,24 @@ This repository contains the kernel standard refinement module. The kernel modul
 The srm-modules, being part of the kernel or not, offer a standardised interface for data refinement processing. This standardisation is deeply linked to the standardisation of the data storage. The following page gives the presentation of the standardised module interface : 
 </p>
 
-* [Module standard interface](Standard interface)
+* [Module standard interface](Standard interface_v0.1)
 
 <p align="justify">
 The following pages give the documentation of each implemented kernel srm-module explaining all their specificities : 
 </p>
 
-* [srm-elphel - Elphel module](srm-elphel_beta)
+* [srm-elphel - Elphel module](srm-elphel_v0.1)
 
 <p align="justify">
 Being central in the module standard interface and linked to the standardised data storage structure, the MMSR addresses specification is described on the following page : 
 </p>
 
-* [MMSR address standard](MMSR address_beta)
+* [MMSR address standard](MMSR address_v0.1)
 
 ## Development
 
 <p align="justify">
-The <i>srm-kernel</i> current release is 0.1 (v0.1). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
+The <i>srm-kernel</i> current release is 0.2 (v0.2). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
@@ -58,7 +58,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/srm-kernel.git
     $ cd srm-kernel
-    $ git checkout v0.1
+    $ git checkout v0.2
 
 <p align="justify">
 To build the binaries directory using make, use the command : 
