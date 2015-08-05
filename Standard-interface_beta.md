@@ -26,7 +26,7 @@ The first rule modules are subject to is related to the way arguments and parame
 The second rules is also linked to the way module hash sums are computed on the basis of the command line : 
 </p>
 
-    A argument starting with '--' switch is not considered in the
+    An argument starting with '--' switch is not considered in the
     computation of the module hash sum. In other words, arguments 
     starting with '-' switch are the only arguments kept for this
     computation.
