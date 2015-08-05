@@ -64,7 +64,7 @@ The following arguments are related to the srm-module script execution :
 
     The parameter of this argument gives the execution mode of the
     srm-module. The default value is 'default' and trigger the
-    module data processing.
+    module data refinement processing.
 
     If 'nodes' is provided and if the mount point of the standard
     storage structure is specified, the modules dumps on the
