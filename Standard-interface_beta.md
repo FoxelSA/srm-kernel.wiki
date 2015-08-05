@@ -105,7 +105,7 @@ Finally, the following arguments are used to signify to srm-modules which data h
 
     --address
 
-    The parameter of this argument is MMSR addresses used to
+    The parameter of this argument is an MMSR address used to
     determine which poses have to be considered by the module
     processing stage.
 
