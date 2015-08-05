@@ -15,7 +15,7 @@ The first element of the standard interface are given by simple rules that have 
 </p>
 
 <p align="justify">
-The first rule modules are subject to is related to the way arguments and parameters are handled to produce to module hash sum used for data refinement results storage : 
+The first rule modules are subject to is related to the way arguments and parameters are handled to produce the module hash sum used for data refinement results storage : 
 </p>
 
     Any given argument, specified with '--' or '-' switches, has to
