@@ -7,6 +7,7 @@ This page gives access to development history. It gives the added features docum
 **Beta**
 
 * [Home page of beta](Home_beta)
+* [Module standard interface](Standard interface_beta)
 
 **Release 0.1 (v0.1)**
 
