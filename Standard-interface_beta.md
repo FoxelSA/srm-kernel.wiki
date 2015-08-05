@@ -83,7 +83,7 @@ The following arguments are related to the srm-module script execution :
 
     --thread
 
-    The parameter of the argument can be both a number or a path to
+    The parameter of this argument can be both a number or a path to
     a GNU parallel SSH configuration file.
 
     If a number is provided, the module executes its task on the
@@ -91,6 +91,16 @@ The following arguments are related to the srm-module script execution :
     configuration file is provided, the module uses it to specify
     GNU parallel the available node and thread count for its data
     processing.
+
+    --local-thread
+
+    The parameter of this argument has to be a number. Its default
+    is one.
+
+    This parameter allows to improve parallel processing management
+    by allowing locally parallelized software used by the module
+    kernel script to be parallelized in addition to the parallel
+    processing managed through GNU Parallel and main module script.
 
     --force
 
@@ -123,7 +133,7 @@ Finally, the following arguments are used to signify to srm-modules which data h
     The parameter of this argument is used to identify the data 
     storage node to consider for searching poses to process using
     the provided MMSR addresses. A list of the possible node can be
-    displayed using 
+    displayed using : 
 
         --display nodes (--mount-point required)
 
