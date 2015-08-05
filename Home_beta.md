@@ -5,7 +5,7 @@ The standard refinement modules (SRM) are responsible of data processing engaged
 </p>
 
 <p align="justify">
-The standard refinement modules are designated as standard in the way the data processing interface they offer is identical from a module to another, providing and simple and standardized front-end to data processing and storage management.
+The standard refinement modules are designated as standard in the way the data processing interface they offer is identical from a module to another, providing a simple and standardized front-end to data processing and storage management.
 </p>
 
 <p align="justify">
