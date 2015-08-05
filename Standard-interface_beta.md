@@ -76,7 +76,7 @@ The following arguments are related to the srm-module script execution :
     storage node considering the given arguments and their
     parameters.
 
-    If 'iclass' or 'iclass' is provided as parameter, the module
+    If 'iclass' or 'oclass' is provided as parameter, the module
     dumps in the standard error output the input and output
     classification of the input and output data it considers in it
     processing chain, respectively.
