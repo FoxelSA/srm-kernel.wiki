@@ -10,4 +10,6 @@ This page is committed to the specific installation of the <a href="https://gith
 Get the software package according to your distribution of linux : 
 </p>
 
+    cd 
+
 ## ImageJ-Elphel installation
