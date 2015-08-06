@@ -24,7 +24,7 @@ As described in the standard interface documentation, this module expects a para
 ## Demonstration
 
 <p align="justify">
-The following command illustrates the module usage on a set of camera poses all contained in a single <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_beta"><i>MMSR</i></a> range : 
+The following command illustrates the module script call on a set of camera poses all contained in a single <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_beta"><i>MMSR</i></a> range : 
 </p>
 
     srm-raw-eqrtile --mount-point /path/to/storage\
