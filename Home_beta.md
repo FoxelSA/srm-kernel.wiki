@@ -45,6 +45,7 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 </p>
 
 * __parallel__
+* __enblend__
 
 <p align="justify">
 that have to be installed following their own documentation.
