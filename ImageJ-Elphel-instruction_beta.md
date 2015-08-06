@@ -6,4 +6,8 @@ This page is committed to the specific installation of the <a href="https://gith
 
 ## ImageJ installation
 
+<p align="justify">
+Get the software package according to your distribution of linux : 
+</p>
+
 ## ImageJ-Elphel installation
