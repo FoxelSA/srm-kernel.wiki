@@ -52,7 +52,7 @@ The <i>srm-kernel</i> comes also with the following external dependencies :
 </p>
 
 * __Fidj/ImageJ__ <[Official site](http://fiji.sc/Fiji)> - [Specific instruction](ImageJ-Elphel instruction_beta)
-* __imagej-elphel__ <[Github repository](https://github.com/F0x06/imagej-elphel)>
+* __imagej-elphel__ <[Github repository](https://github.com/F0x06/imagej-elphel)> - [Specific instruction](ImageJ-Elphel instruction_beta)
 
 <p align="justify">
 that have to be installed following their own documentation.
