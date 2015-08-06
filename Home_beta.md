@@ -21,7 +21,7 @@ The <i>srm-modules</i>, being part of the kernel or not, offer a standardised in
 * [Module standard interface](Standard interface_beta)
 
 <p align="justify">
-The following pages give the documentation of each implemented kernel srm-module explaining all their specificities : 
+The following pages give the documentation of each implemented kernel <i>srm-module</i> explaining all their specificities : 
 </p>
 
 * [srm-elphel - Elphel module](srm-elphel_v0.1)
