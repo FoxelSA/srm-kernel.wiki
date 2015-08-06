@@ -22,3 +22,11 @@ As described in the standard interface documentation, this module expects a para
 </p>
 
 ## Demonstration
+
+<p align="justify">
+The following command gives an example of the module script call for the processing of camera poses all contained within the same <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_beta"><i>MMSR</i></a> range : 
+</p>
+
+<p align="justify">
+On this example, the refinement process handled by this module is executed on four instance of the module kernel script.
+</p>
