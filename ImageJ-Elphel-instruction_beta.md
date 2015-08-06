@@ -12,7 +12,7 @@ The installation starts by getting the software implementation package :
 
     $ cd /some/install/path/
     $ wget http://jenkins.imagej.net/job/Stable-Fiji/\
-         lastSuccessfulBuild/artifact/fiji-linux64.tar.gz
+           lastSuccessfulBuild/artifact/fiji-linux64.tar.gz
 
 <p align="justify">
 Simply unpack the downloaded package as follows : 
