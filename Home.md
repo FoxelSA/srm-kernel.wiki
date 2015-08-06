@@ -46,10 +46,6 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 
 * __parallel__
 
-<p align="justify">
-that have to be installed following their own documentation.
-</p>
-
 ## Compilation
 
 <p align="justify">
