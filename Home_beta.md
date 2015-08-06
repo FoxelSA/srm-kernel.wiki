@@ -1,7 +1,7 @@
 ## Standard Refinement Modules<br />Kernel modules - srm-kernel 0.2 (beta)
 
 <p align="justify">
-The standard refinement modules (SRM) are responsible of data processing engaged in the standard data storage structure. In this way, they are also responsible of maintaining the storage structure through the management of the processed data.
+The standard refinement modules (<i>SRM</i>) are responsible of data processing engaged in the standard data storage structure. In this way, they are also responsible of maintaining the storage structure through the management of the processed data.
 </p>
 
 <p align="justify">
