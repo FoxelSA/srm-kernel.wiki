@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-This page is committed to the specific installation of the <a href="https://github.com/F0x06/imagej-elphel">imagej-elphel</a> plug-in.
+This page is committed to the specific installation of the <a href="https://github.com/F0x06/imagej-elphel"><i>imagej-elphel</i></a> plug-in and the related installation of <i>Fiji/ImageJ</i> software.
 </p>
 
 ## ImageJ installation
