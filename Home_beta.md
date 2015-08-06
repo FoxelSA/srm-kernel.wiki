@@ -26,6 +26,7 @@ The following pages give the documentation of each implemented kernel <i>srm-mod
 
 * [Elphel injection module - srm-elphel](srm-elphel_beta)
 * [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_beta)
+* [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_beta)
 
 <p align="justify">
 Being central in the module standard interface and linked to the standardised data storage structure, the MMSR addresses specification is described on the following page : 
