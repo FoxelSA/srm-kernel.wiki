@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>srm-elphel</i> module is dedicated to the validation and the injection of the <a href="http://www3.elphel.com/index.php">Elphel</a> camera device data in the standard storage structure. In other word, in addition to the injection of the data in the structure, this module is also used to select data useful to be refined leaving the other in the pure raw data.
+The <i>srm-elphel</i> module is dedicated to the validation and the injection of the <a href="http://www3.elphel.com/index.php">Elphel</a> camera device data in the standard storage structure. In other word, in addition to the injection of the data in the structure, this module is also used to select data useful to be refined leaving other data in the specific raw data structure.
 </p>
 
 <p align="justify">
