@@ -27,5 +27,5 @@ Considering raw data coming from an Elphel camera device, the module usage can b
                1400684000_023612-1400684104_023612
 
 <p align="justify">
-On this example, the module extract two ranges of pose of the raw data coming from an Elphel camera device and inject them in the standard storage structure in order to allow to refine them with subsequent srm-modules.
+On this example, the module extract two ranges of pose of the raw data coming from an Elphel camera device and inject them in the standard storage structure in order to allow them to be refine with subsequent srm-modules.
 </p>
