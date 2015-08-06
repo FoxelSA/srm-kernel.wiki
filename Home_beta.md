@@ -48,6 +48,13 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 * __enblend__
 
 <p align="justify">
+The <i>srm-kernel</i> comes also with the following external dependencies : 
+</p>
+
+* ImageJ (Fidj distribution) <[Official site](http://fiji.sc/Fiji)>
+* 
+
+<p align="justify">
 that have to be installed following their own documentation.
 </p>
 
