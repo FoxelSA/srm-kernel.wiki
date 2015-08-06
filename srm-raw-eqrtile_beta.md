@@ -10,7 +10,7 @@ This refinement module is responsible of create tiles of image in equirectangula
 In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_beta">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
 </p>
 
-    -m [execution_mode]
+    -m [parameter]
 
     The parameter of this argument simply specifies the method used to
     compute the equirectangular tiles. If 'elphel-plugin' is specified
