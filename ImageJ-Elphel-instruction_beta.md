@@ -11,7 +11,8 @@ The installation starts by getting the software implementation package :
 </p>
 
     cd /some/install/path/
-    wget http://jenkins.imagej.net/job/Stable-Fiji/lastSuccessfulBuild/artifact/fiji-linux64.tar.gz
+    wget http://jenkins.imagej.net/job/Stable-Fiji/\
+         lastSuccessfulBuild/artifact/fiji-linux64.tar.gz
 
 <p align="justify">
 Simply unpack the downloaded package as follows : 
@@ -38,7 +39,8 @@ As soon as <i>Fiji/ImageJ</i> is installed as previously described, the <i>Image
 The plugin is simply built using the following command : 
 </p>
 
-    ../ImageJ-linux64 --headless --compile-and-run Elphel/Eyesis_Correction.java
+    ../ImageJ-linux64 --headless \
+                      --compile-and-run Elphel/Eyesis_Correction.java
 
 <p align="justify">
 without taking into account the error on missing <i>XML</i> configuration file.
