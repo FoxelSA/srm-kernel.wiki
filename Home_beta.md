@@ -51,7 +51,7 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 The <i>srm-kernel</i> comes also with the following external dependencies : 
 </p>
 
-* __ImageJ__ (Fidj distribution) <[Official site](http://fiji.sc/Fiji)>
+* __Fidj/ImageJ__ <[Official site](http://fiji.sc/Fiji)>
 * __imagej-elphel__ <[Github repository](https://github.com/F0x06/imagej-elphel)>
 
 <p align="justify">
