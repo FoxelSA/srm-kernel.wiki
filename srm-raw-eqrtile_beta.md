@@ -28,7 +28,7 @@ The following command illustrates the module script call on a set of camera pose
 </p>
 
     srm-raw-eqrtile --mount-point /path/to/storage\
-                    --address 00-0e-64-08-1b-6e/1400683811/1400683814/
+                    --address 00-0e-64-08-1b-6e/1400683811/1400683814/\
                     1400683880_023612-1400684950_023612\
                     -n b7e875c4e210e73f -m elphel-plugin\
                     --thread 2 --local-thread 4
