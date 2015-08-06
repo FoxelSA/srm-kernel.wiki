@@ -33,7 +33,7 @@ in order to add <i>Fiji/ImageJ</i> to the standard path variable.
 ## ImageJ-Elphel installation
 
 <p align="justify">
-As soon as <i>Fiji/ImageJ</i> is installed as previously described, the <i>ImageJ-Elphel</i> plugin is installed as follows. First get the plugin source files :  
+As soon as <i>Fiji/ImageJ</i> is installed as previously described, the <i>ImageJ-Elphel</i> plug-in is installed as follows. First get the plugin source files :  
 </p>
 
     $ cd /some/install/path/Fiji.app/plugins
