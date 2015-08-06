@@ -28,7 +28,7 @@ The following command gives an example of the module script call for the process
 </p>
 
     srm-eqrtile-panorama --mount-point /path/to/storage\
-                         --address 00-0e-64-08-1b-6e/1400683811/1400683814/
+                         --address 00-0e-64-08-1b-6e/1400683811/1400683814/\
                          1400683880_023612-1400684950_023612\
                          -n 2825a3e461d54047 -m enblend --thread 4
 
