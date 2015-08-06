@@ -27,7 +27,7 @@ To finish the installation, it is a good practice to run the software once in or
     # ln -s /some/install/path/Fiji.app/ImageJ-linux64 /usr/bin/ImageJ-linux64
 
 <p align="justify">
-in order to add <i>Fiji/ImageJ</i> in the standard path variable.
+in order to add <i>Fiji/ImageJ</i> to the standard path variable.
 </p>
 
 ## ImageJ-Elphel installation
