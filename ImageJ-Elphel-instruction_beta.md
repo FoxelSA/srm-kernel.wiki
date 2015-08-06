@@ -21,7 +21,7 @@ Simply unpack the downloaded package as follows :
     $ tar -vxf fiji-linux64-20140602.tar.gz
 
 <p align="justify">
-To finish the installation, it is a good practice to run the software once in order to complete its implementation (mostly regarding java environment). The last steps simply consist in creating a soft link as follows : 
+To finish the installation, it is a good practice to run the software once in order to complete its implementation (mostly regarding java environment). The last steps simply consists in creating a soft link as follows : 
 </p>
 
     # ln -s /some/install/path/Fiji.app/ImageJ-linux64 /usr/bin/ImageJ-linux64
