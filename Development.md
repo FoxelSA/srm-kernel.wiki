@@ -6,12 +6,12 @@ This page gives access to development history. It gives the added features docum
 
 **Release 0.2 (v0.2)**
 
-* [Home page of beta](Home_beta)
-* [Module standard interface](Standard interface_beta)
-* [Elphel injection module - srm-elphel](srm-elphel_beta)
-* [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_beta)
-* [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_beta)
-* [MMSR address standard](MMSR address_beta)
+* [Home page of beta](Home)
+* [Module standard interface](Standard interface_v0.2)
+* [Elphel injection module - srm-elphel](srm-elphel_v0.2)
+* [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.2)
+* [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.2)
+* [MMSR address standard](MMSR address_v0.2)
 
 **Release 0.1 (v0.1)**
 
