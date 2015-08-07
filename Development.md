@@ -12,6 +12,7 @@ This page gives access to development history. It gives the added features docum
 * [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.2)
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.2)
 * [MMSR address standard](MMSR address_v0.2)
+* [Specific instructions](ImageJ-Elphel instruction_v0.2)
 
 **Release 0.1 (v0.1)**
 
