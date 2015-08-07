@@ -7,7 +7,7 @@ This refinement module is responsible of create tiles of image in equirectangula
 ## Presentation
 
 <p align="justify">
-In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_beta">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
+In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.2">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
 </p>
 
     -m [parameter]
@@ -24,7 +24,7 @@ As described in the standard interface documentation, this module expects a para
 ## Demonstration
 
 <p align="justify">
-The following command illustrates the module script call on a set of camera poses all contained in a single <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_beta"><i>MMSR</i></a> range : 
+The following command illustrates the module script call on a set of camera poses all contained in a single <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_v0.2"><i>MMSR</i></a> range : 
 </p>
 
     srm-raw-eqrtile --mount-point /path/to/storage\
