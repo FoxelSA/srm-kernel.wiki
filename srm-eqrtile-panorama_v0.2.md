@@ -7,7 +7,7 @@ This module is responsible of the creation of whole panoramas in equirectangular
 ## Presentation
 
 <p align="justify">
-In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_beta">standard interface</a> arguments and parameters, this module expects the following execution mode arguments and parameters : 
+In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.2">standard interface</a> arguments and parameters, this module expects the following execution mode arguments and parameters : 
 </p>
 
     -m [parameter]
@@ -24,7 +24,7 @@ As described in the standard interface documentation, this module expects a para
 ## Demonstration
 
 <p align="justify">
-The following command gives an example of the module script call for the processing of camera poses all contained within the same <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_beta"><i>MMSR</i></a> range : 
+The following command gives an example of the module script call for the processing of camera poses all contained within the same <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_v0.2"><i>MMSR</i></a> range : 
 </p>
 
     srm-eqrtile-panorama --mount-point /path/to/storage\
