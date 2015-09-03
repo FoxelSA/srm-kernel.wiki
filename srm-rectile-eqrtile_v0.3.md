@@ -13,7 +13,7 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
     -m [parameter]
 
     The parameter of this argument simply specifies the method used
-    to compute the rectilinear tiles. If 'norama-suite' is provided as
+    to compute the equirectangular tiles. If 'norama-suite' is provided as
     parameter the software of the same name is considered.
 
 <p align="justify">
