@@ -57,6 +57,7 @@ The <i>srm-kernel</i> comes also with the following external dependencies :
 
 * __Fiji/ImageJ__ <[Official site](http://fiji.sc/Fiji)> - [Specific instructions](ImageJ-Elphel instruction_v0.3)
 * __imagej-elphel__ <[Github repository](https://github.com/FoxelSA/imagej-elphel)> - [Specific instructions](ImageJ-Elphel instruction_v0.3)
+* __norama-suite 0.3.1__ <[Github repository](https://github.com/FoxelSA/norama-suite)>
 
 <p align="justify">
 that have to be installed following their own documentation.
