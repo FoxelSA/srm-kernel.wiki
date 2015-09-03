@@ -26,10 +26,12 @@ The first rule modules are subject to is related to the way arguments and parame
 The second rules is also linked to the way module hash sums are computed on the basis of the command line : 
 </p>
 
-    An argument starting with '--' switch is not considered in the
-    computation of the module hash sum. In other words, arguments 
-    starting with '-' switch are the only arguments kept for this
-    computation.
+    ----------------------------------------------------------------
+    An argument starting with '--' switch and its parameter is not 
+    considered in the computation of the module hash sum. In other
+    words, only arguments starting with '-' switch and their unique
+    parameter are kept for the computation of the result storage
+    hash value.
 
 <p align="justify">
 It follows from that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage locations for the refined data. This consideration motivates the last rule : 
