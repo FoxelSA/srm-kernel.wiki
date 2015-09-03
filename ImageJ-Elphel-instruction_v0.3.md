@@ -42,7 +42,7 @@ As soon as <i>Fiji/ImageJ</i> is installed as previously described, the <i>Image
     $ rm -rf ./Elphel-git/
 
 <p align="justify">
-The plugin is simply built using the following command : 
+The plug-in is simply built using the following command : 
 </p>
 
     $ ../ImageJ-linux64 --headless \
