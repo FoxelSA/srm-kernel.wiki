@@ -9,6 +9,7 @@ This page gives access to development history. It gives the added features docum
 * [Home page of release 0.3 (v0.3)](Home_v0.3)
 * [Module standard interface](Standard interface_v0.3)
 * [MMSR address standard](MMSR address_v0.3)
+* [Specific instructions](ImageJ-Elphel instruction_v0.3)
 
 **Release 0.2 (v0.2)**
 
