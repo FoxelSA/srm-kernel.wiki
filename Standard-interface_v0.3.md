@@ -33,7 +33,7 @@ The second rules is also linked to the way module hash sums are computed on the 
     hash value.
 
 <p align="justify">
-It follows from that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage locations for the refined data. This consideration motivates the last rule : 
+It follows that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage locations for the refined data. This consideration motivates the last rule : 
 </p>
 
     Arguments specified with '-' switch cannot have default values.
