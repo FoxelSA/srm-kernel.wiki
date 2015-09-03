@@ -7,7 +7,7 @@ This refinement module is responsible of creating tiles of image in equirectangu
 ## Presentation
 
 <p align="justify">
-In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.2">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
+In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
 </p>
 
     -m [parameter]
