@@ -29,7 +29,7 @@ The following pages give the documentation of each implemented kernel <i>srm-mod
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.2)
 
 <p align="justify">
-Being central in the module standard interface and linked to the standardised data storage structure, the MMSR addresses specification is described on the following page : 
+Being central in the module standard interface and linked to the standardised data storage structure, the MMSR addresses standardisation is described on the following page : 
 </p>
 
 * [MMSR address standard](MMSR address_v0.3)
