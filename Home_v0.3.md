@@ -49,6 +49,7 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 </p>
 
 * __bash__
+* __coreutils__
 * __parallel__
 * __enblend__
 * __dcraw__
