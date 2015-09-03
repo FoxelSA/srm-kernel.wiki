@@ -44,6 +44,8 @@ The <i>srm-kernel</i> current release is 0.1 (v0.1). The master branch contains 
 The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
 </p>
 
+* __bash__
+* __coreutils__
 * __parallel__
 
 ## Compilation
