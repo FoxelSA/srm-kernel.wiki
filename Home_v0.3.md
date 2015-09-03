@@ -21,28 +21,13 @@ The <i>srm-modules</i>, being part of the kernel or not, offer a standardised in
 * [Module standard interface](Standard interface_v0.3)
 
 <p align="justify">
-The following pages give the documentation of each implemented kernel <i>srm-module</i> explaining all their specificities. Starting with the injection module responsible of raw data selection : 
+The following pages give the documentation of each implemented kernel <i>srm-module</i> explaining all their specificities : 
 </p>
 
 * [Elphel injection module - srm-elphel](srm-elphel_v0.3)
-
-<p align="justify">
-The following modules considers raw data as their source classification : 
-</p>
-
 * [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
 * [Raw to rectilinear tile module - srm-raw-rectile](srm-raw-rectile_v0.3)
-
-<p align="justify">
-The following modules considers rectilinear tile images as their source classification : 
-</p>
-
 * [Rectilinear to equirectangular tile module - srm-rectile-eqrtile](srm-rectile-eqrtile_v0.3)
-
-<p align="justify">
-The following modules considers equirectangular tile images as their source classification : 
-</p>
-
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.3)
 
 <p align="justify">
