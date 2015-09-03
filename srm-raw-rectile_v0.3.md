@@ -11,11 +11,10 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
 </p>
 
     -m [parameter]
-    ----------------------------------------------------------------
-    The parameter of this argument simply specifies the method used to
-    compute the equirectangular tiles. If 'elphel-plugin' is specified
-    the module considers the ImageJ-Elphel plugin for the computation
-    of the tiles.
+
+    The parameter of this argument simply specifies the method used
+    to compute the rectilinear tiles. If 'dcraw' is provided as
+    parameter the software of the same name is considered.
 
 <p align="justify">
 As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data. Note also that providing local thread parameter has no effect for this specific module, the software it uses being not parallelized.
