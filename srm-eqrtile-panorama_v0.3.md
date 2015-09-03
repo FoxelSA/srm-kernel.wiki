@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-This module is responsible of the creation of whole panoramas in equirectangular projection based on tiles also in the same projection.
+This module is responsible of the computation of whole panoramas image in equirectangular projection based on tiles images expected in the same projection.
 </p>
 
 ## Presentation
