@@ -28,7 +28,7 @@ This page gives access to development history. It gives the added features docum
 
 **Release 0.1 (v0.1)**
 
-* [Home page of release 0.1 (v0.1)](Home)
+* [Home page of release 0.1 (v0.1)](Home_v0.1)
 * [Module standard interface](Standard interface_v0.1)
 * [srm-elphel - Elphel module](srm-elphel_v0.1)
 * [MMSR address standard](MMSR address_v0.1)
