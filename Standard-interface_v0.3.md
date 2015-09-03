@@ -103,6 +103,10 @@ The following arguments are related to the srm-module script execution :
     kernel script to be parallelized in addition to the parallel
     processing managed through GNU Parallel and main module script.
 
+    Locally, depending on the software they use, srm-modules have
+    not the possibility to trigger parallel processing locally. In
+    those case, the parameter of this argument is simply ignored.
+
     --force
 
     If the parameter of this argument is 'false', the module do not
