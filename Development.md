@@ -8,6 +8,9 @@ This page gives access to development history. It gives the added features docum
 
 * [Home page of release 0.3 (v0.3)](Home_v0.3)
 * [Module standard interface](Standard interface_v0.3)
+* [Elphel injection module - srm-elphel](srm-elphel_v0.3)
+* [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
+* [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.3)
 * [MMSR address standard](MMSR address_v0.3)
 * [Specific instructions](ImageJ-Elphel instruction_v0.3)
 
