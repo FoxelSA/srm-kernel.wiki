@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The srm-modules standard interface is the common basis shared by all modules. Module being simple scripts, the standard interface is the formalism with which arguments and parameters are specified during script calls for data refinement processing and their storage.
+The srm-modules standard interface is the common basis shared by all modules. Module being simple scripts, the standard interface is the formalism with which arguments and parameters are specified during script calls for data refinement processing and storage.
 </p>
 
 <p align="justify">
