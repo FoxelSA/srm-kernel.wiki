@@ -25,10 +25,10 @@ The following pages give the documentation of each implemented kernel <i>srm-mod
 </p>
 
 * [Elphel injection module - srm-elphel](srm-elphel_v0.3)
-
+&nbsp;
 * [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
 * [Raw to rectilinear tile module - srm-raw-rectile](srm-raw-rectile_v0.3)
-
+&nbsp;
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.3)
 
 <p align="justify">
