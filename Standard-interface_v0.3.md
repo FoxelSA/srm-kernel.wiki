@@ -145,5 +145,5 @@ Finally, the following arguments are used to signify to srm-modules which data h
     as argument and parameter of the module.
 
 <p align="justify">
-More documentation about <i>MMSR</i> can be found on the following <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_v0.2">page</a>.
+More documentation about <i>MMSR</i> can be found on the following <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_v0.3">page</a>.
 </p>
