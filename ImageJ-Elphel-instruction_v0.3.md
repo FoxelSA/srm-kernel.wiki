@@ -37,7 +37,7 @@ As soon as <i>Fiji/ImageJ</i> is installed as previously described, the <i>Image
 </p>
 
     $ cd /some/install/path/Fiji.app/plugins
-    $ git clone https://github.com/F0x06/imagej-elphel.git Elphel-git
+    $ git clone https://github.com/FoxelSA/imagej-elphel.git Elphel-git
     $ mv Elphel-git/src/main/java/ ./Elphel
     $ rm -rf ./Elphel-git/
 
