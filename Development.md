@@ -11,6 +11,7 @@ This page gives access to development history. It gives the added features docum
 * [Elphel injection module - srm-elphel](srm-elphel_v0.3)
 * [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
 * [Raw to rectilinear tile module - srm-raw-rectile](srm-raw-rectile_v0.3)
+* [Rectilinear to equirectangular tile module - srm-rectile-eqrtile](srm-rectile-eqrtile_v0.3)
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.3)
 * [MMSR address standard](MMSR address_v0.3)
 * [Specific instructions](ImageJ-Elphel instruction_v0.3)
