@@ -1,6 +1,7 @@
 ## Overview
 
 <p align="justify">
+This refinement module is dedicated to the computation of the equirectangular representation of the rectilinear images coming from digitising devices. Its role is then simple to compute the conversion in equirectangular representation of the rectilinear source images.
 </p>
 
 ## Presentation
