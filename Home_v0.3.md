@@ -48,12 +48,14 @@ The <i>srm-kernel</i> current release is 0.3 (v0.3). The master branch contains 
 The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with the following package dependencies : 
 </p>
 
+* __bash__
 * __parallel__
 * __enblend__
 * __dcraw__
 * __imagemagick__
 * __rsync__
 * __exiv2__
+* __libtiff-tools__
 
 <p align="justify">
 The <i>srm-kernel</i> comes also with the following external dependencies : 
