@@ -24,7 +24,7 @@ An <i>MMSR</i> address simply gives the required information needed to identify 
     aa-bb-cc-dd-ee-ff/1400683811/1400683814/1400683880_023612-1400684104_023612
 
 <p align="justify">
-The first element of the address gives the camera <i>MAC</i> address when the second and third elements give the master and segment timestamps, respectively. Two timestamps are then given, separated by a minus, that give the range of the poses pointed by the <i>MMSR</i> address. The different parts of the address are separated using <i>slashes</i> characters.
+The first element of the address gives the camera <i>MAC</i> address when the second and third elements give the master and segment timestamps, respectively. Two timestamps are then given, separated by a minus, that give the range of the poses pointed by the <i>MMSR</i> address. The different parts of the address are separated using <i>slash</i> characters.
 </p>
 
 <p align="justify">
