@@ -51,6 +51,8 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 * __parallel__
 * __enblend__
 * __dcraw__
+* __imagemagick__
+* __rsync__
 
 <p align="justify">
 The <i>srm-kernel</i> comes also with the following external dependencies : 
