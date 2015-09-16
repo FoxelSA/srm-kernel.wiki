@@ -11,8 +11,8 @@ The installation starts by getting the software implementation package :
 </p>
 
     $ cd /some/install/path/
-    $ wget http://jenkins.imagej.net/job/Stable-Fiji/\
-           lastSuccessfulBuild/artifact/fiji-linux64.tar.gz
+    $ wget http://fiji.sc/downloads/Life-Line/\
+           fiji-linux64-20140602.tar.gz
 
 <p align="justify">
 Simply unpack the downloaded package as follows : 
