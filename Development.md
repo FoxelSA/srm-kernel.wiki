@@ -6,6 +6,8 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.3.1 (b0.3.1)**
 
+* [Equirectangular tile to rectilinear tile - srm-eqrtile-rectile](srm-eqrtile-rectile_v0.3.1)
+
 **Release 0.3 (v0.3)**
 
 * [Home page of release 0.3 (v0.3)](Home)
