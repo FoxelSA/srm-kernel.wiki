@@ -4,12 +4,14 @@
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 </p>
 
+**Beta 0.3.1 (b0.3.1)**
+
 **Release 0.3 (v0.3)**
 
 * [Home page of release 0.3 (v0.3)](Home)
 * [Module standard interface](Standard interface_v0.3)
 * [Elphel injection module - srm-elphel](srm-elphel_v0.3)
-* [Raw to equrectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
+* [Raw to equirectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
 * [Raw to rectilinear tile module - srm-raw-rectile](srm-raw-rectile_v0.3)
 * [Rectilinear to equirectangular tile module - srm-rectile-eqrtile](srm-rectile-eqrtile_v0.3)
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.3)
