@@ -13,8 +13,9 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
     -m [parameter]
 
     The parameter of this argument simply specifies the method used
-    to compute the equirectangular tiles. If 'norama-suite' is provided as
-    parameter the software of the same name is considered.
+    to compute the equirectangular tiles. If 'norama-suite' is
+    provided as parameter the software of the same name is
+    considered.
 
 <p align="justify">
 As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data.
