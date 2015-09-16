@@ -1,6 +1,7 @@
 ## Overview
 
 <p align="justify">
+This module is considered to compute the rectilinear representation of the images coming from the digitising devices based on their equirectangular projection.
 </p>
 
 ## Presentation
