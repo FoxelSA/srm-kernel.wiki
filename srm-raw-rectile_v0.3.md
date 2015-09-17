@@ -33,5 +33,5 @@ The following command illustrates the module script call on a set of camera pose
                     --thread 2
 
 <p align="justify">
-On this example, the refinement process handled by this module is executed on two instance of the module kernel script.
+On this example, the refinement process handled by this module is executed on two instances of the module kernel script.
 </p>
