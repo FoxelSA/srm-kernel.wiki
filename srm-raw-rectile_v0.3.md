@@ -17,7 +17,7 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
     parameter the software of the same name is considered.
 
 <p align="justify">
-As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data. Note also that providing local thread parameter has no effect for this specific module, the software it uses being not parallelized.
+As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data. Note also that providing local thread parameter has no effect for this specific module, the software it uses not being parallelized.
 </p>
 
 ## Demonstration
