@@ -11,7 +11,7 @@ The <i>srm-module</i> is the part of the specific <i>srm-modules</i> that consid
 ## Presentation
 
 <p align="justify">
-The usage of this module is extremely simple requiring only the standard storage structure mount point and a collection of <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_v0.3"><i>MMSR</i></a> addresses. In other words this module does not require any specific parameter in addition to those provided by the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a>.
+The usage of this module is extremely simple requiring only the standard storage structure mount point and a collection of <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_v0.3"><i>MMSR</i></a> addresses. In other words, this module does not require any specific parameter in addition to those provided by the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a>.
 </p>
 
 ## Demonstration
