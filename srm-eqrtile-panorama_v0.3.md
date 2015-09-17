@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-This module is responsible of the computation of whole panorama images provided in equirectangular projection based on tiles images expected in the same projection.
+This module is responsible of the computation of whole panorama images provided in equirectangular projection based on tile images expected in the same projection. The considered tile images have to come with information on how assemble them to create the whole panoramic image.
 </p>
 
 ## Presentation
@@ -12,10 +12,9 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
 
     -m [parameter]
 
-    The parameter of this argument describe the method used by
-    the module to compute the panorama images. If 'enblend' is
-    provided, panoramas are created using the software of the
-    same name. 
+    The parameter of this argument describe the method used by the
+    module to compute the panorama images. If 'enblend' is provided,
+    panoramas are created using the software of the same name. 
 
 <p align="justify">
 As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data.
@@ -33,5 +32,5 @@ The following command gives an example of the module script call for the process
                          -n 2825a3e461d54047 -m enblend --thread 4
 
 <p align="justify">
-On this example, the refinement process handled by this module is executed on four instance of the module kernel script.
+On this example, the refinement process handled by this module is executed on four instances of the module kernel script allowing only one thread to the sub-process they have to handle.
 </p>
