@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-This refinement module is responsible of the creation of rectilinear tile image on the basis of raw data coming out of digitising devices. In other words, this module simply convert the raw data of the devices in their colorimetric (<i>RGB</i>) representation through debayering (demosaicing) process.
+This refinement module is responsible of the creation of rectilinear tile images on the basis of raw data coming out of digitising devices. In other words, this module simply convert the raw data of the devices in their colorimetric (<i>RGB</i>) representation through debayering (demosaicing) process.
 </p>
 
 ## Presentation
