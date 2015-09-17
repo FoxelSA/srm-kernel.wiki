@@ -11,7 +11,7 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
 </p>
 
     -m [parameter]
-    ----------------------------------------------------------------
+
     The parameter of this argument simply specifies the method used
     to compute the equirectangular tiles. If 'elphel-plugin' is 
     specified the module considers the ImageJ-Elphel plugin for the 
