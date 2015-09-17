@@ -27,7 +27,7 @@ The second rules is also linked to the way module hash sums are computed on the 
 </p>
 
     An argument starting with '--' switch and its parameter are not 
-    considered in the computation of the module hash sum. In other
+    considered for the computation of the module hash sum. In other
     words, only arguments starting with '-' switch and their unique
     parameter are kept for the computation of the result storage
     hash value.
