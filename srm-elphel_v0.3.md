@@ -24,8 +24,9 @@ Considering raw data coming from an Elphel camera device, the module usage can b
                --address 00-0e-64-08-1b-6e/1400683811/1400683814/\
                1400683880_023612-1400684950_023612\
                --address 00-0e-64-08-1b-6e/1400683811/1400683814/\
-               1400684000_023612-1400684104_023612
+               1400684000_023612-1400684104_023612\
+               --thread 2
 
 <p align="justify">
-On this example, the module extract two ranges of pose of the raw data coming from an Elphel camera device and inject them in the standard storage structure in order to allow them to be refined with subsequent <i>srm-modules</i>.
+On this example, the module extract two ranges of pose of the raw data coming from an Elphel camera device and inject them in the standard storage structure in order to allow them to be refined with subsequent <i>srm-modules</i>. Two threads are allowed to performs the injection procedure on this example.
 </p>
