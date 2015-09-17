@@ -5,7 +5,7 @@ The <i>srm-elphel</i> module is dedicated to the validation and the injection of
 </p>
 
 <p align="justify">
-The srm-module is the part of the specific srm-modules that consider camera device raw data as their source classification. It then differs from other srm-modules in the way no source data node has to be provided, the module knowing itself where to search raw data.
+The <i>srm-module</i> is the part of the specific <i>srm-modules</i> that consider camera device raw data as their source classification. It then differs from other <i>srm-modules</i> in the way no source data node has to be provided, the module knowing itself where to search raw data.
 </p>
 
 ## Presentation
