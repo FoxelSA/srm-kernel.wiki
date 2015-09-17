@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-This refinement module is responsible of converting raw data into equirectangular mapped tile typically toward the creation of whole panoramas creation in the same projection. The equirectangular tiles are also used to produce rectilinear tiles for 3D-reconstruction taking advantage of the optical and chromatic correction performed by this module refinement process.
+This refinement module is responsible of converting raw data into equirectangular mapped tile images typically toward the creation of whole panoramas creation in the same projection. The equirectangular tiles are also used to produce rectilinear tiles for 3D-reconstruction taking advantage of the optical and chromatic correction performed by this module refinement process.
 </p>
 
 ## Presentation
