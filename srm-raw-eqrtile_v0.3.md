@@ -34,5 +34,5 @@ The following command illustrates the module script call on a set of camera pose
                     --thread 2 --local-thread 4
 
 <p align="justify">
-On this example, the refinement process handled by this module is executed on two instance of the module kernel script each allowing four threads for the sub-process they have to handle.
+On this example, the refinement process handled by this module is executed on two instances of the module kernel script each allowing four threads for the sub-process they have to handle.
 </p>
