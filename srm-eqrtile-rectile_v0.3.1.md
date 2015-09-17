@@ -4,6 +4,10 @@
 This module is considered to compute the rectilinear representation of the images coming from the digitising devices based on their equirectangular projection.
 </p>
 
+<p align="justify">
+Traditionally, equirectangular mapping of the tile images are obtained using rectilinear images as source data. Some software producing only equirectangular tile images, this module can by used to retrieve the rectilinear images.
+</p>
+
 ## Presentation
 
 <p align="justify">
