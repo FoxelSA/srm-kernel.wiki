@@ -11,6 +11,7 @@
 * [srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
 * [srm-raw-rectile](srm-raw-rectile_v0.3)
 * [srm-rectile-eqrtile](srm-rectile-eqrtile_v0.3)
+* [srm-eqrtile-rectile](srm-eqrtile-rectile_v0.3.1)
 * [srm-eqrtile-panorama](srm-eqrtile-panorama_v0.3)
 
 &nbsp; Section : mmsr address 
