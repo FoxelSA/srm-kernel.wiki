@@ -11,7 +11,7 @@ Formally, <i>srm-modules</i> are made of two scripts, a main script used to call
 ## Presentation
 
 <p align="justify">
-The first element of the standard interface is given through simple rules that have to be respected by any srm-module being part of the kernel or not. Those rules fix the way arguments and parameters are specified.
+The first element of the standard interface is given through simple rules that have to be respected by any <i>srm-module</i> being part of the kernel or not. Those rules fix the way arguments and parameters are specified.
 </p>
 
 <p align="justify">
