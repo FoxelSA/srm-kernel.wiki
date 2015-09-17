@@ -33,23 +33,23 @@ The second rules is also linked to the way module hash sums are computed on the 
     hash value.
 
 <p align="justify">
-It follows that a srm-module called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage locations for the refined data. This consideration motivates the last rule : 
+It follows that a <i>srm-module</i> called with the exact same arguments and parameters except for one single difference in the parameter of an '-' switch argument will generates two different hash sum and so two different storage locations for the refined data. This consideration motivates the last rule : 
 </p>
 
     Arguments specified with '-' switch cannot have default values.
 
 <p align="justify">
-It means that an argument engaged in the computation of the hash sum required by the module has to be formally given at each srm-module call. The module has not the right to used a default value.
+It means that an argument engaged in the computation of the hash sum required by the module has to be formally given at each <i>srm-module</i> call. The module has not the right to used a default value.
 </p>
 
 <p align="justify">
-Finally, a last good practice about implementation in the srm-module kernel script concern re-processing of the same data using the same processing chain : srm-module have the responsibility to detects already processed data, at the level of the poses, in order not to process them more than once. Moreover, srm-modules have to check if the forced reprocessing parameter is provided to reprocess already processed data.
+Finally, a last good practice about implementation in the <i>srm-module</i> kernel script concern re-processing of the same data using the same processing chain : <i>srm-module</i> have the responsibility to detects already processed data, at the level of the poses, in order not to process them more than once. Moreover, <i>srm-modules</i> have to check if the forced reprocessing parameter is provided to reprocess already processed data.
 </p>
 
 ## Standard interface
 
 <p align="justify">
-The standard interface formalise the way arguments and parameters not engaged in the computation of the srm-module hash sums have to be specified. Those arguments and parameters are common to all srm-modules and concern specification of the parameters that are not linked to the proper data refinement parameterisation. Starting with the data storage related arguments : 
+The standard interface formalise the way arguments and parameters not engaged in the computation of the <i>srm-module</i> hash sums have to be specified. Those arguments and parameters are common to all <i>srm-modules</i> and concern specification of the parameters that are not linked to the proper data refinement parameterisation. Starting with the data storage related arguments : 
 </p>
 
     --mount-point
@@ -58,7 +58,7 @@ The standard interface formalise the way arguments and parameters not engaged in
     standard data storage is mounted on the considered computer
 
 <p align="justify">
-The following arguments are related to the srm-module script execution : 
+The following arguments are related to the <i>srm-module</i> script execution : 
 </p>
 
     --display
@@ -79,7 +79,7 @@ The following arguments are related to the srm-module script execution :
 
     If 'iclass' or 'oclass' is provided as parameter, the module
     dumps in the standard error output the input and output
-    classification of the input and output data it considers in it
+    classification of the input and output data it considers in its
     processing chain, respectively.
 
     --thread
@@ -90,7 +90,7 @@ The following arguments are related to the srm-module script execution :
     If a number is provided, the module executes its task on the
     local machine using the provided number as thread count. If a
     configuration file is provided, the module uses it to specify
-    GNU parallel the available node and thread count for its data
+    GNU parallel the available nodes and threads count for its data
     processing.
 
     --local-thread
@@ -112,10 +112,10 @@ The following arguments are related to the srm-module script execution :
     If the parameter of this argument is 'false', the module do not
     reprocess data already processed. If 'true' is provided as
     parameter, the module process data and also reprocess data 
-    already processed.
+    already processed. The default value is 'false'.
 
 <p align="justify">
-Finally, the following arguments are used to signify to srm-modules which data have to be considered for the refinement they have to perform : 
+Finally, the following arguments are used to signify to <i>srm-modules</i> which data have to be considered for the refinement they have to perform : 
 </p>
 
     --address
