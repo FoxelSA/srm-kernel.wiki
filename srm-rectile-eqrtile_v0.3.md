@@ -1,13 +1,13 @@
 ## Overview
 
 <p align="justify">
-This refinement module is used to compute the equirectangular representation of the rectilinear images coming from digitising devices. Its role is then simply to compute the conversion in equirectangular representation of the rectilinear source images.
+This refinement module is used to compute the equirectangular representation of the rectilinear images coming from digitising devices. Its role is then simply to compute the conversion in equirectangular representation of the rectilinear source images. The provided equirectangular images are then tile images used to compose whole equirectangular panoramic images.
 </p>
 
 ## Presentation
 
 <p align="justify">
-In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
+In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a> arguments and parameters, this module expects the following execution mode arguments and parameters : 
 </p>
 
     -m [parameter]
