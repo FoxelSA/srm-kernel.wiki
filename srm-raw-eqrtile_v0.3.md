@@ -7,15 +7,15 @@ This refinement module is responsible of converting raw data into equirectangula
 ## Presentation
 
 <p align="justify">
-In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
+In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a> arguments and parameters, this module expects the following execution mode arguments and parameters : 
 </p>
 
     -m [parameter]
-
-    The parameter of this argument simply specifies the method used to
-    compute the equirectangular tiles. If 'elphel-plugin' is specified
-    the module considers the ImageJ-Elphel plugin for the computation
-    of the tiles.
+    ----------------------------------------------------------------
+    The parameter of this argument simply specifies the method used
+    to compute the equirectangular tiles. If 'elphel-plugin' is 
+    specified the module considers the ImageJ-Elphel plugin for the 
+    computation of the tiles.
 
 <p align="justify">
 As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data.
