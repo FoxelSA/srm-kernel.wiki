@@ -7,7 +7,7 @@ This module is considered to compute the rectilinear representation of the image
 ## Presentation
 
 <p align="justify">
-In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a> argument and parameters, this module expects the following execution mode arguments and parameters : 
+In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%20interface_v0.3">standard interface</a> arguments and parameters, this module expects the following execution mode arguments and parameters : 
 </p>
 
     -m [parameter]
@@ -33,5 +33,5 @@ The following command illustrates the module script call on a set of camera pose
                         --thread 2 --local-thread 2
 
 <p align="justify">
-On this example, the refinement process handled by this module is executed on two instance of the module kernel script each allowing two threads for the sub-process they have to handle.
+On this example, the refinement process handled by this module is executed on two instances of the module kernel script each allowing two threads for the sub-process they have to handle.
 </p>
