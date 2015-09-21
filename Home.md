@@ -58,6 +58,7 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 * __rsync__
 * __exiv2__
 * __libtiff-tools__
+* __libimage-exiftool-perl__
 
 <p align="justify">
 The <i>srm-kernel</i> comes also with the following external dependencies : 
