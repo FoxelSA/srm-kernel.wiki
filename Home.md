@@ -68,6 +68,7 @@ The <i>srm-kernel</i> comes also with the following external dependencies :
 * __imagej-elphel__ <[Github repository](https://github.com/FoxelSA/imagej-elphel)> - [Specific instructions](ImageJ-Elphel instruction_v0.3)
 * __norama-suite 0.3.1__ <[Github repository](https://github.com/FoxelSA/norama-suite)>
 * __Movie2DNG__ <[Github repository](https://github.com/FoxelSA/Movie2DNG)>
+* __feature-suite beta__ <[Github repository](https://github.com/FoxelSA/feature-suite)>
 
 <p align="justify">
 that have to be installed following their own documentation.
