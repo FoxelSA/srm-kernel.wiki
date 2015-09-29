@@ -4,6 +4,10 @@
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 </p>
 
+**Beta 0.4**
+
+* [Module standard interface](Standard interface_v0.4)
+
 **Release 0.3.1 (v0.3.1)**
 
 * [Equirectangular tile to rectilinear - srm-eqrtile-rectile](srm-eqrtile-rectile_v0.3.1)
