@@ -120,13 +120,9 @@ Finally, the following arguments are used to signify to <i>srm-modules</i> which
 
     --address
 
-    The parameter of this argument is an MMSR address used to
-    determine which poses have to be considered by the module
-    processing stage.
-
-    This argument allows only one single MMSR as parameter. Now,
-    this argument can be respecified with a parameter as many times
-    as necessary.
+    The parameter of this argument is a list of MMSR address,
+    separated by commas, used to determine which poses have to be
+    considered by the module processing stage.
 
     -n
 
