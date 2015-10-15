@@ -5,7 +5,7 @@ The <i>srm-modules</i> standard interface is the common basis shared by all modu
 </p>
 
 <p align="justify">
-Formally, <i>srm-modules</i> are made of two scripts, a main script used to call the refinement processing chain and a <i>kernel</i> script that implements the processing chain itself. Scripts are implemented in this way to allows usage of <i>GNU parallel</i> for parallel processing management.
+Formally, pose <i>srm-modules</i> are made of two scripts, a main script used to call the refinement processing chain and a <i>kernel</i> script that implements the processing chain itself. Scripts are implemented in this way to allows usage of <i>GNU parallel</i> for parallel processing management. Cluster <i>srm-modules</i> consist in one single script that implements the whole processing chain, the parallelization of the task being left to the underlying softwares.
 </p>
 
 ## Presentation
