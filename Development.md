@@ -14,7 +14,7 @@ This page gives access to development history. It gives the added features docum
 * [Rectilinear to equirectangular tile module - srm-rectile-eqrtile](srm-rectile-eqrtile_v0.4)
 * [Equirectangular tile to rectilinear - srm-eqrtile-rectile](srm-eqrtile-rectile_v0.4)
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.4)
-* [Rectilinear to HDR panorama - srm-rectile-hdrpanorama](srm-rectile-hdrpanorama_v0.4)
+* [Panorama to HDR panorama - srm-panorama-hdrpanorama](srm-rectile-hdrpanorama_v0.4)
 * [MMSR address standard](MMSR address_v0.4)
 * [Specific instructions](ImageJ-Elphel instruction_v0.4)
 
