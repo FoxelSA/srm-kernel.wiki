@@ -59,6 +59,7 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 * __coreutils__
 * __parallel__
 * __enblend__
+* __enfuse__
 * __dcraw__
 * __imagemagick__
 * __rsync__
