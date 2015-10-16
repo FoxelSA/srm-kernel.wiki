@@ -37,4 +37,5 @@ The following command gives an example of the module script call for the computa
                              -n 80440a7ac320f14e -m enfuse --thread 4
 
 <p align="justify">
+This module being a cluster module, the thread number allocated for the processing depends on the underlying software. In this case, four thread are given to the considered software.
 </p>
