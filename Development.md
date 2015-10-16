@@ -7,6 +7,8 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.4**
 
 * [Module standard interface](Standard interface_v0.4)
+* [MMSR address standard](MMSR address_v0.4)
+* [Specific instructions](ImageJ-Elphel instruction_v0.4)
 
 **Release 0.3.1 (v0.3.1)**
 
