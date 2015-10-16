@@ -83,9 +83,10 @@ The following arguments are related to the <i>srm-module</i> script execution :
     processing chain, respectively.
 
     --thread
-
+    ----------------------------------------------------------------
     The parameter of this argument can be both a number or a path to
-    a GNU parallel SSH configuration file.
+    a GNU parallel SSH configuration file in case of pose module and
+    is a number in the case of cluster modules.
 
     If a number is provided, the module executes its task on the
     local machine using the provided number as thread count. If a
@@ -96,7 +97,7 @@ The following arguments are related to the <i>srm-module</i> script execution :
     --local-thread
 
     The parameter of this argument has to be a number. Its default
-    is one.
+    is one and is only available for pose modules.
 
     This parameter allows to improve parallel processing management
     by allowing locally parallelized software used by the module
