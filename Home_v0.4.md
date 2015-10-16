@@ -21,7 +21,7 @@ The <i>srm-modules</i>, being part of the kernel or not, offer a standardised in
 * [Module standard interface](Standard interface_v0.4)
 
 <p align="justify">
-The following pages give the documentation of each implemented kernel <i>srm-module</i> explaining all their specificities : 
+Two major type of refinement module are offered : pose modules and cluster modules. Pose modules are used to refine pose producing refined data at the level of the pose, the results still being considered as poses. Cluster modules consider more than one pose as source data to produce more complicated results that becomes a refinement of a collection of poses. The following pages give the documentation of each implemented kernel <i>srm-module</i> that are pose module, explaining all their specificities : 
 </p>
 
 * [Elphel injection module - srm-elphel](srm-elphel_v0.4)
@@ -30,6 +30,10 @@ The following pages give the documentation of each implemented kernel <i>srm-mod
 * [Rectilinear to equirectangular tile module - srm-rectile-eqrtile](srm-rectile-eqrtile_v0.4)
 * [Equirectangular tile to rectilinear - srm-eqrtile-rectile](srm-eqrtile-rectile_v0.4)
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.4)
+
+<p align="justify">
+The following pages give the documentation of 
+</p>
 
 <p align="justify">
 Being central in the module standard interface and linked to the standardised data storage structure, the <i>MMSR</i> addresses standardisation is described on the following page : 
