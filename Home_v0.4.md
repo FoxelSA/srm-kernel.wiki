@@ -70,8 +70,8 @@ The <i>srm-kernel</i> has been validated under Ubuntu 14.04 LTS and comes with t
 The <i>srm-kernel</i> comes also with the following external dependencies : 
 </p>
 
-* __Fiji/ImageJ__ <[Official site](http://fiji.sc/Fiji)> - [Specific instructions](ImageJ-Elphel instruction_v0.3)
-* __imagej-elphel__ <[Github repository](https://github.com/FoxelSA/imagej-elphel)> - [Specific instructions](ImageJ-Elphel instruction_v0.3)
+* __Fiji/ImageJ__ <[Official site](http://fiji.sc/Fiji)> - [Specific instructions](ImageJ-Elphel instruction_v0.4)
+* __imagej-elphel__ <[Github repository](https://github.com/FoxelSA/imagej-elphel)> - [Specific instructions](ImageJ-Elphel instruction_v0.4)
 * __norama-suite 0.3.1__ <[Github repository](https://github.com/FoxelSA/norama-suite)>
 * __Movie2DNG__ <[Github repository](https://github.com/FoxelSA/Movie2DNG)>
 
