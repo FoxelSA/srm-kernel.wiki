@@ -35,6 +35,8 @@ Two major type of refinement module are offered : pose modules and cluster modul
 The following pages give the documentation of each implemented kernel cluster <i>srm-module</i> : 
 </p>
 
+* [Panorama to HDR panorama - srm-panorama-hdrpanorama](srm-panorama-hdrpanorama_v0.4)
+
 <p align="justify">
 Being central in the module standard interface and linked to the standardised data storage structure, the <i>MMSR</i> addresses standardisation is described on the following page : 
 </p>
