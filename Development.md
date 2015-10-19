@@ -25,7 +25,7 @@ This page gives access to development history. It gives the added features docum
 
 **Release 0.3 (v0.3)**
 
-* [Home page of release 0.3 (v0.3)](Home)
+* [Home page of release 0.3 (v0.3)](Home_v0.3)
 * [Module standard interface](Standard interface_v0.3)
 * [Elphel injection module - srm-elphel](srm-elphel_v0.3)
 * [Raw to equirectangular tile module - srm-raw-eqrtile](srm-raw-eqrtile_v0.3)
