@@ -30,6 +30,7 @@ Two major type of refinement module are offered : pose modules and cluster modul
 * [Rectilinear to equirectangular tile module - srm-rectile-eqrtile](srm-rectile-eqrtile_v0.4)
 * [Equirectangular tile to rectilinear - srm-eqrtile-rectile](srm-eqrtile-rectile_v0.4)
 * [Equirectangular tile to panorama - srm-eqrtile-panorama](srm-eqrtile-panorama_v0.4)
+* [Panorama to panorama - srm-panorama-panorama](srm-panorama-panorama_v0.4)
 
 <p align="justify">
 The following pages give the documentation of each implemented kernel cluster <i>srm-module</i> : 
