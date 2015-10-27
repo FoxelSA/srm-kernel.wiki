@@ -23,12 +23,16 @@ As described in the standard interface documentation, this module expects a para
 ## Demonstration
 
 <p align="justify">
+The following command shows a module call on two range provided by two <a href="https://github.com/FoxelSA/srm-kernel/wiki/MMSR%20address_v0.4"><i>MMSR</i></a> ranges. It then trigger the three dimensional reconstruction of the environment based on rectilinear tiles : 
 </p>
 
-    srm-rectile-cloud --mount-point /foxel/mnt/zfs/labs/Laboratory-of-Certification/storage-certification\
+    srm-rectile-cloud --mount-point /path/to/storage
                       -n ed14ba8afc9164ad -m openmvg -o crown -d omvs \
-                      --address 00-0e-64-08-1b-6e/1434060322/1434060325/1434061060_772040-1434061076_772040,\
-                      00-0e-64-08-1b-6e/1434060322/1434060325/1434061132_772040-1434061154_772040\
+                      --address\
+                      00-0e-64-08-1b-6e/1434060322/1434060325/\
+                      1434061060_772040-1434061076_772040,\
+                      00-0e-64-08-1b-6e/1434060322/1434060325/\
+                      1434061132_772040-1434061154_772040\
                       --thread 4
 
 <p align="justify">
