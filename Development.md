@@ -4,6 +4,10 @@
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 </p>
 
+**Beta 0.4.1 (v0.4.1)**
+
+* [Rectilinear to point cloud - srm-rectile-cloud](srm-rectile-cloud_v0.4.1)
+
 **Release 0.4 (v0.4)**
 
 * [Home page of release 0.4 (v0.4)](Home_v0.4)
