@@ -15,18 +15,27 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
     The parameter of this argument simply specifies the software
     used to compute the visual odometry of the provided rectilinear
     image. If 'openmvg' is provided, the software of the same name
-    is considered.
+    is considered. When 'openmvgrig' is provided, the specific mode
+    of openMVG is considered for visual odometry estimation.
 
     -o [parameter]
 
     The parameter of this argument defines, when considering elphel
     eyesis4pi camera, which of the sensor configuration has to be
-    considered for visual odometry computation. If 'front' or 'back'
-    are provided, the module only considers the front or back sensor
-    of the middle crown. If 'crown' is provided, the modules takes
-    the eight sensor that belong to the middle crown. When 'sp1024'
-    or 'sp1425' are provided, the first or second stereo-pairs are
-    considered, respectively.
+    considered for visual odometry computation. 
+
+    If 'front' or 'back' are provided, the module only considers the
+    front or back sensor of the middle crown. Those two mode are
+    only available for non-rig visual odometry estimation.
+
+    If 'crown' is provided, the modules takes the eight sensor that
+    belong to the middle crown. When 'crownsp' is provided, the two
+    stereo-pairs sensor are added to the assembly. When 'total' is
+    provided, the whole sensor of the eyesis4pi camera are taken
+    into account.
+
+    When 'sp1024' or 'sp1425' are provided, the first or second
+    stereo-pairs are considered, respectively.
 
     -d [parameter]
 
