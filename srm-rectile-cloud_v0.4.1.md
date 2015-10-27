@@ -1,6 +1,7 @@
 ## Overview
 
 <p align="justify">
+The <i>srm-rectile-cloud</i> cluster module is designed to compute three dimensional reconstruction of the environment based on rectilinear images. The modules can use different reconstruction mode and produce dense point cloud. Depending on the considered mode, the module is able to produce directly metric reconstruction of the environment.
 </p>
 
 ## Presentation
@@ -10,7 +11,29 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
 </p>
 
     -m [parameter]
-    ----------------------------------------------------------------
+
+    The parameter of this argument simply specifies the software
+    used to compute the visual odometry of the provided rectilinear
+    image. If 'openmvg' is provided, the software of the same name
+    is considered.
+
+    -o [parameter]
+
+    The parameter of this argument defines, when considering elphel
+    eyesis4pi camera, which of the sensor configuration has to be
+    considered for visual odometry computation. If 'front' or 'back'
+    are provided, the module only considers the front or back sensor
+    of the middle crown. If 'crown' is provided, the modules takes
+    the eight sensor that belong to the middle crown. When 'sp1024'
+    or 'sp1425' are provided, the first or second stereo-pairs are
+    considered, respectively.
+
+    -d [parameter]
+
+    The parameter of this argument gives the software to use for
+    the production of the dense point cloud based on the visual
+    odometry. When 'openmvs' is provided, the software of the same
+    name is considered.
 
 <p align="justify">
 As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data.
