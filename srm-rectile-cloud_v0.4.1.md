@@ -16,7 +16,9 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
     used to compute the visual odometry of the provided rectilinear
     image. If 'openmvg' is provided, the software of the same name
     is considered. When 'openmvgrig' is provided, the specific mode
-    of openMVG is considered for visual odometry estimation.
+    of openMVG is considered for visual odometry estimation. In this
+    case, the estimated visual odometry should be metric, and so,
+    the dense point cloud.
 
     -o [parameter]
 
