@@ -1,4 +1,4 @@
-## Standard Refinement Modules<br />Kernel modules - srm-kernel 0.4
+## Standard Refinement Modules<br />Kernel modules - srm-kernel 0.4.1
 
 <p align="justify">
 The standard refinement modules (<i>SRM</i>) are responsible of data processing engaged in the standard data storage structure. In this way, they are also responsible of maintaining the storage structure through the management of the processed data.
@@ -37,6 +37,7 @@ The following pages give the documentation of each implemented kernel cluster <i
 </p>
 
 * [Panorama to HDR panorama - srm-panorama-hdrpanorama](srm-panorama-hdrpanorama_v0.4)
+* [Rectilinear to point cloud - srm-rectile-cloud](srm-rectile-cloud_v0.4.1)
 
 <p align="justify">
 Being central in the module standard interface and linked to the standardised data storage structure, the <i>MMSR</i> addresses standardisation is described on the following page : 
@@ -47,7 +48,7 @@ Being central in the module standard interface and linked to the standardised da
 ## Development
 
 <p align="justify">
-The <i>srm-kernel</i> current release is 0.4 (v0.4). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
+The <i>srm-kernel</i> current release is 0.4.1 (v0.4.1). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
@@ -75,6 +76,8 @@ The <i>srm-kernel</i> comes also with the following external dependencies :
 * __imagej-elphel__ <[Github repository](https://github.com/FoxelSA/imagej-elphel)> - [Specific instructions](ImageJ-Elphel instruction_v0.4)
 * __norama-suite 0.3.1__ <[Github repository](https://github.com/FoxelSA/norama-suite)>
 * __Movie2DNG__ <[Github repository](https://github.com/FoxelSA/Movie2DNG)>
+* __openMVG 0.8__
+* __openMVS__
 
 <p align="justify">
 that have to be installed following their own documentation.
@@ -88,7 +91,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/srm-kernel.git
     $ cd srm-kernel
-    $ git checkout v0.4
+    $ git checkout v0.4.1
 
 <p align="justify">
 To build the binaries directory using make, use the command : 
