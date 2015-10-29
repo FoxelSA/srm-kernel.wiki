@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>srm-rectile-cloud</i> cluster module is designed to compute three dimensional reconstruction of the environment based on rectilinear images. The modules can use different reconstruction mode and produce dense point cloud. Depending on the considered mode, the module is able to produce directly metric reconstruction of the environment.
+The <i>srm-rectile-cloud</i> cluster module is designed to compute three dimensional reconstruction of the environment based on rectilinear images. The modules can use different reconstruction mode and produce dense point cloud.
 </p>
 
 ## Presentation
@@ -31,10 +31,7 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
     only available for non-rig visual odometry estimation.
 
     If 'crown' is provided, the modules takes the eight sensor that
-    belong to the middle crown. When 'crownsp' is provided, the two
-    stereo-pairs sensor are added to the assembly. When 'total' is
-    provided, the whole sensor of the eyesis4pi camera are taken
-    into account.
+    belong to the middle crown.
 
     When 'sp1024' or 'sp1425' are provided, the first or second
     stereo-pairs are considered, respectively.
