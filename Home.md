@@ -76,7 +76,7 @@ The <i>srm-kernel</i> comes also with the following external dependencies :
 * __imagej-elphel__ <[Github repository](https://github.com/FoxelSA/imagej-elphel)> - [Specific instructions](ImageJ-Elphel instruction_v0.4)
 * __norama-suite 0.3.1__ <[Github repository](https://github.com/FoxelSA/norama-suite)>
 * __Movie2DNG__ <[Github repository](https://github.com/FoxelSA/Movie2DNG)>
-* __openMVG 0.8__
+* __openMVG__
 * __openMVS__
 
 <p align="justify">
