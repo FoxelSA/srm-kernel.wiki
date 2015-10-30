@@ -1,4 +1,4 @@
-## Standard Refinement Modules<br />Kernel modules - srm-kernel 0.4.1
+## Standard Refinement Modules<br />Kernel modules - srm-kernel 0.4.2
 
 <p align="justify">
 The standard refinement modules (<i>SRM</i>) are responsible of data processing engaged in the standard data storage structure. In this way, they are also responsible of maintaining the storage structure through the management of the processed data.
@@ -48,7 +48,7 @@ Being central in the module standard interface and linked to the standardised da
 ## Development
 
 <p align="justify">
-The <i>srm-kernel</i> current release is 0.4.1 (v0.4.1). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
+The <i>srm-kernel</i> current release is 0.4.2 (v0.4.2). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
@@ -91,7 +91,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/srm-kernel.git
     $ cd srm-kernel
-    $ git checkout v0.4.1
+    $ git checkout v0.4.2
 
 <p align="justify">
 To build the binaries directory using make, use the command : 
