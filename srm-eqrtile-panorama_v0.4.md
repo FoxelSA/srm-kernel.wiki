@@ -18,7 +18,8 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
 
     -f [parameter]
 
-    The parameter of this argument describe the output file format used during panorama generation, possible formats are tiff and png. 
+    The parameter of this argument describe the output file format used 
+    during panorama generation, possible formats are tiff and png. 
 
 <p align="justify">
 As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data.
