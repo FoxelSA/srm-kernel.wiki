@@ -16,6 +16,10 @@ In addition to the <a href="https://github.com/FoxelSA/srm-kernel/wiki/Standard%
     module to compute the panorama images. If 'enblend' is provided,
     panoramas are created using the software of the same name. 
 
+    -f [parameter]
+
+    The parameter of this argument describe the output file format used during panorama generation, possible formats are tiff and png. 
+
 <p align="justify">
 As described in the standard interface documentation, this module expects a parameter to the '-n' argument to determine the parentage of the data.
 </p>
